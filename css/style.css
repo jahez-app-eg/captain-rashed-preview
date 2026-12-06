@@ -552,6 +552,9 @@ footer{border-top:1px solid var(--line);margin-top:clamp(50px,7vw,90px);padding-
   .cmp-wrap{max-width:none}
   .rev{flex-basis:min(86vw,420px)}
 }
+@media (max-width:520px){
+  .hdr-end .btn-sm{display:none}
+}
 @media (max-width:620px){
   .cards,.packs{grid-template-columns:1fr}
   .socials{grid-template-columns:1fr}
